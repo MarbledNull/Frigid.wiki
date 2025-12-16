@@ -1,1 +1,1 @@
-Welcome to the Marbleds-Winter-Apocalypse wiki!
+Welcome to the Frigid - Winter Apocalypse wiki!
